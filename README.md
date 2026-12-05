@@ -1,3 +1,5 @@
+> **Aplicação online:** [https://mvneves-dev.github.io/reativacao-de-clientes-inativos/](https://mvneves-dev.github.io/reativacao-de-clientes-inativos/)
+
 ﻿# Reativação de Clientes Inativos
 
 [![React](https://img.shields.io/badge/React-18.3-149eca?logo=react)](https://react.dev/) [![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178c6?logo=typescript)](https://www.typescriptlang.org/) [![Vite](https://img.shields.io/badge/Vite-5.4-646cff?logo=vite)](https://vite.dev/) [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-CDN-06b6d4?logo=tailwindcss)](https://tailwindcss.com/)
